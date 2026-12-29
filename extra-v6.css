@@ -1,0 +1,15 @@
+/* ---- v6 : compte, installation, notifications ---- */
+.auth-tabs{display:flex;gap:8px;margin:14px 0}
+.auth-tabs button{flex:1}
+.auth-tabs button[aria-pressed="true"]{background:var(--forest);color:#fffdf8;border-color:var(--forest)}
+.field{display:block;margin:12px 0 0}
+.field span{display:block;font-size:12px;font-weight:700;color:var(--forest);margin-bottom:6px}
+.msg{font-size:13px;color:#4a5a51;margin:12px 0 0;min-height:18px}
+.msg.error{color:#8a4b2e}
+.linkline{background:none;border:0;padding:0;color:var(--forest);text-decoration:underline;font-size:13px;cursor:pointer;margin-top:10px}
+.banner-install{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;background:var(--white);border:1px solid var(--gold);border-radius:16px;padding:14px 16px;margin-bottom:18px}
+.banner-install p{margin:0;font-size:13px}
+.steps-ios{font-size:13px;color:#4a5a51;margin:10px 0 0;line-height:1.6}
+.account-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.badge-sync{font-size:11px;border:1px solid #cfd5cb;border-radius:99px;padding:4px 10px;color:var(--muted)}
+.badge-sync.on{border-color:var(--forest);color:var(--forest)}

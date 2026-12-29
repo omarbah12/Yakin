@@ -1,0 +1,46 @@
+/* ---- Versets : carrousel d’accueil et verset dans chaque étape ---- */
+.verse-track{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 12px;margin:0 -2px;scrollbar-width:none}
+.verse-track::-webkit-scrollbar{display:none}
+.verse-card{flex:0 0 80%;max-width:300px;scroll-snap-align:start;background:linear-gradient(170deg,#19392e 0%,#244a3c 100%);color:#f3efe4;border-radius:20px;padding:20px 18px;display:flex;flex-direction:column;gap:10px;box-shadow:0 10px 24px rgba(25,57,46,.18);min-height:250px}
+.verse-ar{font-family:"Amiri","Scheherazade New","Traditional Arabic",Georgia,serif;direction:rtl;text-align:right;font-size:24px;line-height:1.9;color:#fffdf8;margin:0}
+.verse-tr{font-family:Georgia,"Times New Roman",serif;font-size:16px;line-height:1.5;color:#eee9da;margin:0}
+.verse-ref{font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:#d8c18b;margin:0}
+.verse-say{margin-top:auto;font-size:15px;line-height:1.45;color:#fffdf8;border-top:1px solid rgba(255,255,255,.14);padding-top:12px;font-style:italic}
+.verse-note{font-size:11.5px;color:#788078;margin:6px 2px 0}
+.step-verse{margin:14px 0 6px;padding:16px 18px;background:#19392e;color:#f3efe4;border-radius:16px;border-left:3px solid #b79a5d}
+.step-verse .verse-ar{font-size:22px;margin:0 0 8px;color:#fffdf8}
+.step-verse .verse-tr{font-size:15.5px;margin:0 0 8px}
+.step-verse .verse-ref{color:#d8c18b;text-transform:none;letter-spacing:.02em;font-size:12px}
+
+/* ---- v9 : défilement des pauses, cartes à partager, feuille d’image ---- */
+.feed-actions{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:14px 0 4px}
+.feed-count{font-size:13px;color:#5E6E66}
+.feed{display:flex;flex-direction:column;gap:14px;margin-top:10px}
+.feed-card{background:linear-gradient(165deg,#19392e 0%,#244a3c 100%);color:#f3efe4;border-radius:22px;padding:26px 22px;box-shadow:0 10px 24px rgba(25,57,46,.16);display:flex;flex-direction:column}
+.feed-card .kind{color:#d8c18b}
+.feed-card.feed-ivory{background:#fffdf8;color:#19392e;border:1px solid #e7e5dc;box-shadow:none}
+.feed-card.feed-ivory .kind{color:#B79A5D}
+.feed-text{font-family:Georgia,"Times New Roman",serif;font-size:21px;line-height:1.5;margin:12px 0;color:inherit}
+.feed-src{font-size:12px;color:#c9d2c9;margin:0}
+.feed-ivory .feed-src{color:#5E6E66}
+.feed-btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.feed-card .btn{border-color:rgba(255,255,255,.35);background:transparent;color:#fffdf8}
+.feed-card .btn.primary{background:#fffdf8;color:#19392e;border-color:#fffdf8}
+.feed-ivory .btn{border-color:#cfd5cb;background:transparent;color:#19392e}
+.feed-ivory .btn.primary{background:#19392e;color:#fffdf8;border-color:#19392e}
+.verse-img{margin-top:auto;background:none;border:1px solid rgba(255,255,255,.3);color:#fffdf8;border-radius:999px;padding:8px 12px;font-size:12px;font-weight:700;align-self:flex-start}
+.sheet-backdrop{position:fixed;inset:0;background:rgba(15,30,25,.5);display:none;align-items:flex-end;justify-content:center;z-index:200}
+.sheet-backdrop.open{display:flex}
+.sheet{background:#F7F4EC;width:100%;max-width:520px;max-height:92vh;overflow:auto;border-radius:22px 22px 0 0;padding:16px 16px calc(18px + env(safe-area-inset-bottom))}
+.sheet-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+.sheet-head strong{font-family:Georgia,serif;font-weight:400;font-size:19px;color:#19392e}
+.sheet-preview canvas{width:100%;height:auto;max-height:52vh;object-fit:contain;border-radius:14px;box-shadow:0 8px 24px rgba(0,0,0,.2);display:block;margin:0 auto}
+.sheet-group{display:flex;gap:8px;margin:12px 0 4px;flex-wrap:wrap}
+.chip-sel{border:1px solid #d9d6cb;background:#fffdf8;border-radius:999px;padding:8px 14px;font-size:13px;font-weight:700;color:#19392e}
+.chip-sel.on{background:#19392e;color:#fffdf8;border-color:#19392e}
+.sheet-btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.sheet-hint{font-size:12px;color:#5E6E66;margin-top:10px}
+.topic-feed{display:flex;flex-direction:column;gap:14px;margin-top:6px}
+/* Bouton « Partager en image » : bien visible, pleine largeur */
+.share-image{width:100%;margin:14px 0 2px;min-height:50px;font-size:15px;font-weight:800;background:#B79A5D;border-color:#B79A5D;color:#19392E}
+.share-image:hover{background:#a88a4f;border-color:#a88a4f;color:#19392E}

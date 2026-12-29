@@ -1,0 +1,71 @@
+/* ---- v11 ---- */
+@font-face{font-family:"Amiri";src:url("../fonts/amiri-arabic-400-normal.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Amiri";src:url("../fonts/amiri-arabic-700-normal.woff2") format("woff2");font-weight:700;font-display:swap}
+.arabic,.verse-ar{font-family:"Amiri",Georgia,serif;line-height:2}
+.ic{width:22px;height:22px;flex:none}
+.situation-card .emoji .ic,.situation-grid .ic,.journey-icon .ic{width:28px;height:28px;color:var(--gold)}
+.mobile-nav{grid-template-columns:repeat(4,minmax(0,1fr))!important}
+.mobile-nav button .ic{width:23px;height:23px}
+.quick-menu button .ic{width:19px;height:19px;color:#567363}
+.greet .heading{font-size:clamp(27px,7vw,36px);margin:8px 0 14px}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);background:var(--white);color:var(--forest);border-radius:99px;padding:9px 14px;font-size:13px;font-weight:600;min-height:40px}
+.chip .ic{width:17px;height:17px;color:var(--gold)}
+.chip.on{background:var(--forest);color:#fffdf8;border-color:var(--forest)}
+.moods{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -18px 18px;padding:2px 18px}
+.moods::-webkit-scrollbar{display:none}
+.moods .chip{flex:none}
+.next-prayer,.ramadan-card{display:flex;align-items:center;gap:13px;width:100%;text-align:left;border:1px solid var(--line);background:var(--white);color:var(--forest);border-radius:18px;padding:15px 16px;margin-bottom:12px}
+.ramadan-card{background:#efe8d6;border-color:#dccc9f}
+.np-icon{width:42px;height:42px;border-radius:13px;background:var(--sage);display:grid;place-items:center}
+.np-copy{flex:1;min-width:0;display:grid}
+.np-copy small{font-size:11px;color:#6b756c}
+.np-copy strong{font-size:15px}
+.np-left{font-size:13px;font-weight:700;color:#8a6b3b;white-space:nowrap}
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0 0 8px}
+.tile{display:grid;justify-items:center;gap:8px;border:1px solid var(--line);background:var(--white);border-radius:17px;padding:17px 6px;color:var(--forest);font-size:12px;font-weight:600}
+.tile .ic{width:27px;height:27px;color:var(--gold)}
+.time-list{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:4px 16px;margin-top:14px}
+.time-row{display:flex;justify-content:space-between;padding:14px 4px;border-bottom:1px solid var(--line);font-size:15px}
+.time-row:last-child{border:0}
+.time-row.next{color:var(--forest);font-weight:800;background:var(--sage);border-radius:10px;padding-left:12px;padding-right:12px}
+.time-row.dim{color:var(--muted);font-size:13px}
+.countdown{display:grid;justify-items:center;background:var(--forest);color:#fffdf8;border-radius:22px;padding:24px;margin:20px 0 14px;text-align:center}
+.countdown small{color:#d8c18b}
+.countdown strong{font:400 46px Georgia,serif;margin:6px 0}
+.ram-day{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:20px;margin-bottom:12px}
+.ram-day.today{border-color:var(--gold)}
+.ram-day h2,.sub-title{font:400 23px Georgia,serif;color:var(--forest);margin:6px 0 10px}
+.sub-title{margin:30px 0 14px}
+.plain-list{padding-left:18px;font-size:14px;line-height:1.9;color:#4a5a51}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:18px 0 6px}
+.seg button{display:flex;justify-content:center;align-items:center;gap:8px;border:1px solid var(--line);background:var(--white);color:var(--forest);border-radius:14px;padding:11px;font-weight:700}
+.seg button[aria-pressed="true"]{background:var(--forest);color:#fffdf8;border-color:var(--forest)}
+.dhikr-list,.habit-list{display:grid;gap:10px;margin-top:12px}
+.dhikr{display:block;width:100%;min-width:0;text-align:left;border:1px solid var(--line);background:var(--white);border-radius:18px;padding:18px;color:var(--ink);user-select:none}
+.dhikr.done{background:var(--sage);border-color:#c3cbb8}
+.dhikr .arabic{display:block;text-align:right;color:var(--forest);margin:0 0 10px;font-size:23px}
+.dhikr-tr{display:block;font-size:13px;color:#4a5a51}
+.dhikr-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:12px}
+.dhikr-foot small{color:var(--muted);font-size:11px}
+.dhikr-foot b{color:var(--forest);background:#f1ede0;border-radius:99px;padding:4px 12px;font-size:13px}
+.tasbih{text-align:center;margin-top:14px}
+.tasbih .arabic{font-size:30px;color:var(--forest);margin:0 0 10px}
+.tasbih-btn{width:190px;height:190px;border-radius:50%;border:8px solid #e5e9dc;background:var(--forest);color:#fffdf8;display:grid;place-content:center;margin:0 auto 8px;touch-action:manipulation;user-select:none}
+.tasbih-btn strong{font:400 52px Georgia,serif}
+.tasbih-btn small{color:#d8c18b}
+.week{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;background:var(--white);border:1px solid var(--line);border-radius:18px;padding:16px;margin-top:18px;text-align:center}
+.week .bar{display:flex;align-items:flex-end;height:70px;width:12px;margin:0 auto 6px;background:#eceae1;border-radius:99px;overflow:hidden}
+.week .bar i{display:block;width:100%;background:var(--forest)}
+.week small{color:var(--muted)}
+.habit{display:flex;align-items:center;gap:13px;border:1px solid var(--line);background:var(--white);border-radius:15px;padding:14px;color:var(--forest);font-weight:600;text-align:left}
+.habit .tick{width:26px;height:26px;border-radius:50%;border:1.5px solid #cfd5cb;display:grid;place-items:center;font-size:13px}
+.habit.on{background:var(--sage)}
+.habit.on .tick{background:var(--forest);border-color:var(--forest);color:#fffdf8}
+.saved-item.answered{border-color:var(--gold);background:#f6f1e2}
+.tel{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:13px 0;border-top:1px solid var(--line);color:var(--forest);text-decoration:none}
+.tel b{font-size:21px}
+.quote-msg{font:italic 16px Georgia,serif}
+a.btn{text-decoration:none}
+.help-link{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;border:1px dashed #cfd5cb;background:transparent;border-radius:15px;padding:14px;color:var(--forest);font-size:13px;font-weight:600;margin-top:18px}
+@media(max-width:420px){.moods{margin-left:-15px;margin-right:-15px;padding-left:15px;padding-right:15px}}

@@ -1,0 +1,7 @@
+# Les deux fonctions sont appelées par le navigateur (abonnement) et par le cron (envoi).
+# Elles n’exigent pas de jeton utilisateur ; l’envoi est protégé par CRON_SECRET.
+[functions.subscribe-push]
+verify_jwt = false
+
+[functions.send-morning]
+verify_jwt = false

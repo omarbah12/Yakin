@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="YAKIN — Trust Beyond What You See. Rappels spirituels pour les moments difficiles.">
+<meta name="theme-color" content="#19392E">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="YAKIN">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="512x512" href="icons/icon-512.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="css/v2.css?v=20261228-v11">
+<link rel="stylesheet" href="css/extra-v4.css?v=20261228-v11">
+<link rel="stylesheet" href="css/override.css?v=20261228-v11">
+<link rel="stylesheet" href="css/extra-v5.css?v=20261228-v11">
+<link rel="stylesheet" href="css/extra-v6.css?v=20261228-v11">
+<link rel="stylesheet" href="css/mobile-polish.css?v=20261228-v11">
+<link rel="stylesheet" href="css/final-fixes.css?v=20261228-v11">
+<title>YAKIN — Trust Beyond What You See</title>
+<link rel="stylesheet" href="css/verses.css?v=20261228-v11">
+<link rel="stylesheet" href="css/v11.css?v=20261228-v11">
+</head>
+<body>
+<div class="app">
+<header class="topbar">
+  <button class="brand" data-go="home" aria-label="YAKIN">
+    <img src="icons/emblem.png" alt="Emblème YAKIN">
+    <span><strong>YAKIN</strong><small data-t="tagline">TRUST BEYOND WHAT YOU SEE</small></span>
+  </button>
+  <div class="top-actions">
+    <button class="lang-btn" id="langBtn" data-act="langToggle" aria-label="Langue / Language">EN</button>
+    <div class="menu-wrap">
+      <button class="menu-trigger" id="menuTrigger" data-act="menuToggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="quickMenu" type="button"><span aria-hidden="true">⋮</span></button>
+      <div class="quick-menu" id="quickMenu" hidden>
+        <div class="quick-menu-heading" data-t="moreTitle">Explorer YAKIN</div>
+        <button type="button" data-go="home"><i data-icon="home"></i><span data-t="navHome">Accueil</span></button>
+        <button type="button" data-go="prayer"><i data-icon="clock"></i><span data-t="navPrayer">Prières</span></button>
+        <button type="button" data-go="feel"><i data-icon="heart"></i><span data-t="navFeel">Émotions</span></button>
+        <button type="button" data-go="ramadan"><i data-icon="moon"></i><span data-t="navRamadan">Ramadan</span></button>
+        <button type="button" data-go="adhkar"><i data-icon="beads"></i><span data-t="navAdhkar">Adhkar</span></button>
+        <button type="button" data-go="duas"><i data-icon="hands"></i><span data-t="navDuas">Mes duas</span></button>
+        <button type="button" data-go="journal"><i data-icon="pen"></i><span data-t="moreJournal">Mon journal</span></button>
+        <button type="button" data-go="help"><i data-icon="help"></i><span data-t="navHelp">J’ai besoin d’aide</span></button>
+        <div class="quick-menu-divider"></div>
+        <button type="button" data-go="account"><i data-icon="user"></i><span data-t="navAccount">Compte</span></button>
+      </div>
+    </div>
+  </div>
+</header>
+<div class="layout"><aside class="sidebar"></aside><main class="main" id="main"><div id="page" aria-live="polite"></div></main></div>
+<nav class="mobile-nav" aria-label="Navigation principale">
+  <button data-go="home"><i data-icon="home"></i><span data-t="navHome">Accueil</span></button>
+  <button data-go="prayer"><i data-icon="clock"></i><span data-t="navPrayer">Prières</span></button>
+  <button data-go="more"><i data-icon="grid"></i><span data-t="navMore">Explorer</span></button>
+  <button data-go="account"><i data-icon="user"></i><span data-t="navAccount">Compte</span></button>
+</nav>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+</div>
+<script src="config.js?v=20261228-v11"></script>
+<script src="js/content.js?v=20261228-v11"></script>
+<script src="js/verses.js?v=20261228-v11"></script>
+<script src="js/content-extra.js?v=20261228-v11"></script>
+<script src="js/guard.js?v=20261228-v11"></script>
+<script src="js/vendor/adhan.js?v=20261228-v11"></script>
+<script src="js/quran-adhkar.js?v=20261228-v11"></script>
+<script src="js/content-v11.js?v=20261228-v11"></script>
+<script src="js/icons.js?v=20261228-v11"></script>
+<script src="js/app.js?v=20261228-v11"></script>
+<script src="js/features.js?v=20261228-v11"></script>
+<script src="js/boot.js?v=20261228-v11"></script>
+</body>
+</html>
